@@ -88,7 +88,7 @@ See `results/` for full outputs:
 ## Project Structure
 
 ```
-food-classifier/
+Final_NutritionTrackerClassification/
 ├── notebooks/
 │   └── food_classifier.ipynb   ← main training & inference notebook
 ├── src/
