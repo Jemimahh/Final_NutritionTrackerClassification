@@ -18,7 +18,7 @@ Photo input → Resize & Normalize (224×224) → EfficientNet-B0 → Top-3 Pred
 
 ## Demo Video
 
-> 📹 [Food Classification Demo](/docs/food_classifier-Demo.mp4)
+> 📹 [Food Classification Demo](https://drive.google.com/file/d/1zBejpnZ3gtreguTwUpYm9bQ9t45ttkNS/view?usp=drive_link)
 
 ---
 
